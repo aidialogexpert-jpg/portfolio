@@ -1,49 +1,60 @@
-# Khalid Muhammad | Python Developer Portfolio
+# Khalid Muhammad | Python Developer & Automation Expert
 
-## 🌐 Live Demo
+## 🌐 Live Portfolio
 👉 [https://aidialogexpert-jpg.github.io/portfolio/](https://aidialogexpert-jpg.github.io/portfolio/)
 
-## 🔐 Admin Panel
-👉 [https://aidialogexpert-jpg.github.io/portfolio/admin.html](https://aidialogexpert-jpg.github.io/portfolio/admin.html)
+## 👨‍💻 About Me
+I am a Python Developer with hands-on experience in automation, AI pipelines, IoT solutions, and network infrastructure. I combine software development with real-world hardware expertise (PABX, Fiber Optic Cabling) to deliver complete solutions.
 
-| **Username** | `kgf292900` |
-| **Password** | `kgf292900` |
+## 🛠️ Core Skills
+- **Languages:** Python, JavaScript, Solidity
+- **Frameworks:** Django, Flask, React, Node.js
+- **AI/ML:** TensorFlow, PyTorch, OpenCV, NLP
+- **IoT:** Raspberry Pi, Arduino, NodeMCU, MQTT
+- **Automation:** Web Scraping, Bots (WhatsApp/Telegram), PDF Processing
+- **Infrastructure:** PABX Systems, Fiber Optic & Copper Cabling, Structured Cabling
+- **Tools:** Git, Docker, REST APIs, PostgreSQL
+
+## 🚀 Key Projects
+
+### 🚗 LPR Automated Parking
+License Plate Recognition system using Python & OpenCV. Reduced manual entry by 95%.
+**Tech:** Python, OpenCV, IoT
+
+### 🏠 Smart Home IoT Suite
+Full home automation with Raspberry Pi, NodeMCU, and sensors.
+**Tech:** Python, Raspberry Pi, MQTT
+
+### 📊 Business Software Suite
+Complete ERP-style system: POS, Biometric Attendance, Payroll, Inventory.
+**Tech:** Python, Django, PostgreSQL
+
+### 🤖 WhatsApp / Telegram Bots
+Automated bots for business communication and order processing.
+**Tech:** Python, APIs, Automation
+
+### 🇵🇰 Urdu Language Chatbot
+Chatbot that understands and responds in Urdu for local businesses.
+**Tech:** Python, NLP, Rasa
+
+### 🌐 Enterprise Networking & Cabling
+Hands-on expertise in Network Cabling (Fiber & Copper), PABX Systems.
+**Tech:** Networking, Fiber Optics, PABX
+
+## 📸 Gallery
+*(Add screenshots of your projects here)*
+
+## 📞 Contact
+- **WhatsApp:** [Click to Chat](https://wa.me/923001234567)
+- **Email:** your.email@example.com
+- **GitHub:** [aidialogexpert-jpg](https://github.com/aidialogexpert-jpg)
+
+## 🤖 AI-Assisted Development
+I leverage advanced AI tools (prompt engineering) to accelerate development and deliver high-quality results faster.
+
+## ✅ Free Trial Offer
+I offer a **free sample task** (e.g., convert 5 PDFs to Excel or a simple automation script) so you can test my skills before hiring me.
 
 ---
 
-## ✨ Features
-
-- ✅ **Smart Project Analyzer** — AI-powered chatbot that analyzes visitor requirements
-- ✅ **Multi-Language Support** — 6 languages (English, Urdu, Hindi, Arabic, French, Spanish)
-- ✅ **Language Dropdown** — Always visible in top bar
-- ✅ **Admin Panel** — Add/edit projects, gallery, social links
-- ✅ **Password Protected** — Username/Password required for admin
-- ✅ **Social Buttons** — GitHub, LinkedIn, WhatsApp, Email, Repository
-- ✅ **Gallery** — Add/remove images via admin
-- ✅ **Projects** — Add/remove projects via admin
-- ✅ **Responsive** — Works on all devices
-- ✅ **WhatsApp Integration** — Direct chat with manager
-- ✅ **Automation Ready** — Built with automation in mind
-
----
-
-## 🤖 Smart Project Analyzer
-
-The Smart Project Analyzer helps visitors:
-1. **Describe their requirement** in simple words
-2. **AI-powered analysis** of the project
-3. **Technology recommendations** based on the requirement
-4. **Environment setup guidance**
-5. **Estimated timeline & cost**
-6. **Direct WhatsApp connection** to discuss further
-
-### How it works:
-- Visitor types their project requirement
-- System analyzes keywords and matches with available skills
-- Generates a comprehensive project analysis report
-- Shows recommended technologies, environment setup, and data requirements
-- Provides WhatsApp button for direct consultation
-
----
-
-## 📁 File Structure
+*Built with automation in mind.*
