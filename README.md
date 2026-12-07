@@ -1,10 +1,10 @@
 # Khalid Muhammad | Python Developer Portfolio
 
 ## 🌐 Live Demo
-👉 [https://tl-star.github.io/direct/](https://tl-star.github.io/direct/)
+👉 [https://aidialogexpert-jpg.github.io/direct/](https://aidialogexpert-jpg.github.io/direct/)
 
 ## 🔐 Admin Panel
-👉 [https://tl-star.github.io/direct/admin.html](https://tl-star.github.io/direct/admin.html)
+👉 [https://aidialogexpert-jpg.github.io/direct/admin.html](https://aidialogexpert-jpg.github.io/direct/admin.html)
 
 | **Username** | `kgf292900` |
 | **Password** | `kgf292900` |
