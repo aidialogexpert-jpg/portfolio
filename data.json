@@ -1,0 +1,59 @@
+{
+  "projects": [
+    {
+      "title": "🚗 LPR Automated Parking",
+      "description": "License Plate Recognition system using Python & OpenCV. Reduced manual entry by 95% and processes 200+ vehicles daily.",
+      "tags": ["Python", "OpenCV", "IoT"]
+    },
+    {
+      "title": "🏠 Smart Home IoT Suite",
+      "description": "Full home automation with Raspberry Pi, NodeMCU, and sensors. Remote control, real-time monitoring, and alerts.",
+      "tags": ["Python", "Raspberry Pi", "MQTT"]
+    },
+    {
+      "title": "📊 Business Software Suite",
+      "description": "Complete ERP-style system: POS, Biometric Attendance, Payroll, Inventory, and WhatsApp integration.",
+      "tags": ["Python", "Django", "PostgreSQL"]
+    },
+    {
+      "title": "🤖 WhatsApp / Telegram Bots",
+      "description": "Automated bots for business communication, order processing, and notifications with custom workflows.",
+      "tags": ["Python", "API", "Automation"]
+    },
+    {
+      "title": "⛓️ Smart Contracts & Web3",
+      "description": "Decentralized applications using Solidity, Web3.js, and Ethereum. Built secure and transparent smart contracts.",
+      "tags": ["Solidity", "Web3", "Ethereum"]
+    },
+    {
+      "title": "🧠 Chatbot Training & NLP",
+      "description": "Trained custom AI chatbots using Rasa, Dialogflow, and custom NLP pipelines for business automation.",
+      "tags": ["Python", "NLP", "Rasa"]
+    },
+    {
+      "title": "🇵🇰 Urdu Language Chatbot",
+      "description": "Developed a chatbot that understands and responds in Urdu. Built for local businesses and customer support.",
+      "tags": ["Python", "NLP", "Urdu"]
+    },
+    {
+      "title": "🤖 AI Prompt Engineering & Research",
+      "description": "Leveraging advanced AI models for complex research, automation workflows, and solving time-consuming technical tasks efficiently.",
+      "tags": ["AI", "Prompt Engineering", "Research"]
+    },
+    {
+      "title": "🌐 Enterprise Networking & Cabling",
+      "description": "Hands-on expertise in Network Cabling (Fiber Optic & Copper), PABX Systems, and structured cabling for robust IT infrastructure.",
+      "tags": ["Networking", "Fiber Optics", "PABX"]
+    },
+    {
+      "title": "🏥 Home Patient Care Devices",
+      "description": "Integration and setup of smart home healthcare devices for patient monitoring and automated care systems.",
+      "tags": ["IoT", "Healthcare", "Automation"]
+    },
+    {
+      "title": "📈 Digital Marketing & Lead Generation",
+      "description": "Managing Meta (Facebook/Instagram) marketing campaigns, lead generation funnels, and business growth strategies.",
+      "tags": ["Meta Marketing", "Lead Generation", "Social Media"]
+    }
+  ]
+}
