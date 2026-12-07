@@ -45,8 +45,8 @@ Hands-on expertise in Network Cabling (Fiber & Copper), PABX Systems.
 *(Add screenshots of your projects here)*
 
 ## 📞 Contact
-- **WhatsApp:** [Click to Chat](https://wa.me/923001234567)
-- **Email:** your.email@example.com
+- **WhatsApp:** [Click to Chat](https://wa.me/923152820296)
+- **Email:** telelenker@gmail.com
 - **GitHub:** [aidialogexpert-jpg](https://github.com/aidialogexpert-jpg)
 
 ## 🤖 AI-Assisted Development
