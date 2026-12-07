@@ -1,10 +1,10 @@
 # Khalid Muhammad | Python Developer Portfolio
 
 ## 🌐 Live Demo
-👉 [https://aidialogexpert-jpg.github.io/direct/](https://aidialogexpert-jpg.github.io/direct/)
+👉 [https://aidialogexpert-jpg.github.io/portfolio/](https://aidialogexpert-jpg.github.io/portfolio/)
 
 ## 🔐 Admin Panel
-👉 [https://aidialogexpert-jpg.github.io/direct/admin.html](https://aidialogexpert-jpg.github.io/direct/admin.html)
+👉 [https://aidialogexpert-jpg.github.io/portfolio/admin.html](https://aidialogexpert-jpg.github.io/portfolio/admin.html)
 
 | **Username** | `kgf292900` |
 | **Password** | `kgf292900` |
