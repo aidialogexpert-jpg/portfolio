@@ -732,7 +732,7 @@
             }
         }
 
-        function renderProjects(projects) {
+                function renderProjects(projects) {
             const grid = document.getElementById('projectsGrid');
             if (!projects || projects.length === 0) {
                 projects = defaultProjects;
@@ -742,10 +742,15 @@
                 const card = document.createElement('div');
                 card.className = 'project-card';
                 const tags = p.tags || [];
+                
+                // یہ نئی لائن لنک دکھائے گی
+                const linkHtml = p.link ? `<a href="${p.link}" target="_blank" style="display: inline-block; margin-top: 10px; color: #58a6ff; text-decoration: none; font-weight: bold;">🔗 View Project Details</a>` : '';
+
                 card.innerHTML = `
                         <h3>${p.title}</h3>
                         <p>${p.description}</p>
                         ${tags.map(t => `<span class="tech-tag">${t}</span>`).join('')}
+                        ${linkHtml}
                     `;
                 grid.appendChild(card);
             });
