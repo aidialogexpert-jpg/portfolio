@@ -3,6 +3,7 @@
     {
       "title": "🚗 KDA Smart Security System",
       "description": "A complete vehicle and security management system built with Python (Flask). Features License Plate Recognition (OCR), Camera management, and a secure dashboard. Includes hardware integration for gate control.",
+      "link": "https://github.com/aidialogexpert-jpg/KDA--SMART-SECURITY#readme",
       "tags": ["Python", "Flask", "OpenCV", "Tesseract", "IoT"]
     },
     {
